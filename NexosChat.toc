@@ -1,0 +1,8 @@
+## Interface: 120107, 16001
+## Title: Nexos Chat
+## Notes: Native chat skin and dockable whisper windows.
+## Author: NexosTEAM
+## Version: 1.0.9
+## SavedVariables: NexosChatDB
+
+NexosChat.lua
